@@ -33,7 +33,7 @@
           "content_policy": "TYPESCRIPT_YAML_JSON_HTML_CSS_SVG_SOURCE_ONLY"
         }
       },
-      "public_note": "MSc Structural Engineering thesis v0.19 · 78-page current working manuscript; approximately 16,687 main-chapter words. Four refined objectives cover the relational schema, linked workflows, independent checks and GitHub Pages browser access. Academic approval and final submission remain separate.",
+      "public_note": "MSc Structural Engineering thesis v0.20 · 78-page current working manuscript; approximately 17,056 main-chapter words, 306-word abstract and 40 cited references. Submission-format and academic review revision; institutional approval and final submission remain separate.",
       "governance": {
         "read_first": "researchers/fabin-gurung/AGENTS.md",
         "engine_protocol": "docs/RESEARCHER_ENGINE_READ_FIRST.md",
