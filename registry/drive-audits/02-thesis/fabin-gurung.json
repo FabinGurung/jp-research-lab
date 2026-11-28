@@ -335,7 +335,7 @@
     "source_tree_sha256": "31d1d9f1df5c06b9330e07f8a94207e0685522ae97d020982ecce8a553657d8a",
     "source_tree_digest_method": "SHA256 of UTF-8 sorted relative paths + NUL + each file SHA256 + newline",
     "source_file_count": 118,
-    "source_provider_byte_readback": "PASS_COMPLETE_SOURCE_ZIP_AND_PDF; 22 changed files and one new scope module uploaded and size confirmed; individual changed-file SHA readback pending",
+    "source_provider_byte_readback": "PASS_COMPLETE_SOURCE_ZIP_AND_PDF_AND_ALL_23_CHANGED_OR_ADDED_MODULAR_FILES; 95 unchanged paths retained from v0.19 source inventory",
     "overfull": 0,
     "unresolved_citations_references": 0,
     "equation_list_entries": 14,
