@@ -1,6 +1,6 @@
 # Fabin Gurung thesis source
 
-The latest working thesis is **v0.19** (29 November 2026), 78 pages.
+The latest working thesis is **v0.20** (29 November 2026), 78 pages.
 [Current PDF](https://drive.google.com/file/d/1LBt3R4u35BxhKjOGoX8YflP7zFJutxBk/view) · [Complete editable LaTeX](https://drive.google.com/file/d/1qC8UkZskLr-Dvqi9QDp8MGfGpPynK836/view) · [Modular source folder](https://drive.google.com/drive/folders/1BBs5wHRSwM6wBSVRhFiNh4XuRCQ5Y43B).
 
 [production-current.json](production-current.json) records the public-safe version, template pin and verified PDF/source digests. The complete modular source and private version history remain in the existing owner Drive controls.
@@ -12,7 +12,8 @@ Compile main.tex with the canonical PU shared template v2.6.4, licensed Times Ne
 - v0.16: earlier 69-page working manuscript, preserved.
 - [v0.17](revisions/v0.17-compiled.json): compiled editorial and column-flexure predecessor, preserved.
 - [v0.18](revisions/v0.18-compiled.json): preserved 70-page predecessor.
-- [v0.19](revisions/v0.19-compiled.json): expanded working manuscript, four objectives and browser-access interpretation; academic signoff is separate from working-version identity.
+- [v0.19](revisions/v0.19-compiled.json): preserved expanded working manuscript.
+- [v0.20](revisions/v0.20-compiled.json): submission-format and academic review revision; academic signoff is separate from working-version identity.
 
 The [Appendix E source](endmatter/appendices/appendix_05.tex), [Appendix F source](endmatter/appendices/appendix_06.tex) and the [one-bay experiment](https://fabingurung.github.io/jp-research-lab/researchers/fabin-gurung/experiments/four-workflows/index.html) distinguish calculated member actions, elastic bending and illustrative reinforcement. The underlying historical captures remain preserved. No structural design certification is implied.
 
