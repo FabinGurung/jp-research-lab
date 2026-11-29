@@ -279,7 +279,7 @@
           "content_policy": "TYPESCRIPT_YAML_JSON_HTML_CSS_SVG_SOURCE_ONLY"
         }
       },
-      "public_note": "R10.3 is the verified 59-page CURRENT technical working thesis on the existing stable Drive PDF/source IDs; 58 separate files are available in the unzipped editable Drive working folder. Shared PU LaTeX style v2.6.4/verified font build; archive PRE R10.1 and POST R10.3 retained. The scientific locked period includes 44 dates/186 field events; the broader historic manuscript period extends to 47 dates/202 events. V07 is six contextual same-date comparisons, NOT full-period independent validation. GEE-V10 remains 22/22 pending researcher decisions, V11 blocked and PPT-CP10 frozen. No researcher Git LaTeX sequence was allocated; academic approval is separate.",
+      "public_note": "R10.10 is the technically verified 76-page CURRENT working thesis; eight landscape maps, 116-file complete source ZIP, and existing stable PDF, ZIP and browsable source links. PU shared style v2.6.4 with embedded Times New Roman; stable PDF/ZIP SHA-256 match the archived release. R10.5–R10.9 preserved. MAP003 V04 executed and raster-verified; strict Ward 16 coverage 43.71%, supplemented sensitivity coverage 84.16%. Six contextual same-date field–satellite comparisons are not full-period independent validation. GEE-V10 and academic approval remain open; PPT-CP10 unchanged. No unverified researcher sequence allocated.",
       "governance": {
         "read_first": "researchers/binay-karki/AGENTS.md",
         "engine_protocol": "docs/RESEARCHER_ENGINE_READ_FIRST.md",
