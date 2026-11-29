@@ -37,5 +37,21 @@
   "branch_policy": "NO_NEW_RESEARCHER_BRANCH_NEEDED__USE_EXISTING_RSH_006_LANES_ONLY",
   "website": "NO_INDEPENDENT_WEBSITE_VERIFIED",
   "drive_mutations": "NONE",
-  "next_direct_child": "Avishek_Kumar_Mandal"
+  "next_direct_child": "Avishek_Kumar_Mandal",
+  "current_reconciliation_20261129": {
+    "working_release": "R10.10",
+    "pdf_pages": 76,
+    "landscape_plates": 8,
+    "complete_zip_file_count": 116,
+    "working_status": "TECHNICALLY_VERIFIED_CURRENT__SCIENTIFIC_APPROVAL_SEPARATE",
+    "canonical_manifest": "researchers/binay-karki/latex/source-and-drive-manifest.json",
+    "map003_ledger": "researchers/binay-karki/gis/map003/version-ledger.json",
+    "original_audit_above": "Historical 8 October audit retained unchanged; current release authority is the canonical manifest.",
+    "open_gates": [
+      "independent full-period validation",
+      "GEE V10 researcher decisions",
+      "academic approval",
+      "researcher sequence baseline verification"
+    ]
+  }
 }
