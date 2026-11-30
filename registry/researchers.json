@@ -76,7 +76,7 @@
           "content_policy": "TYPESCRIPT_YAML_JSON_HTML_CSS_SVG_SOURCE_ONLY"
         }
       },
-      "public_note": "CP114 / LATEX-SEQ-028 is a 115-page exact-Times-New-Roman controlled production PDF; scientific provenance and project-local registrar/Main sync debts remain open. Google Slides and Google Docs are independent lanes, not automatically updated by CP114.",
+      "public_note": "MSc Structural Engineering thesis (2024–2026 batch): user-designated final SEQ055, 147 A4 pages; verified Drive production. Git source parity/release pending (protected upstream sequence; main production manifest remains SEQ045). Journal manuscript is a separate new workstream beginning MANUSCRIPT_SEQ001, not thesis SEQ056. Scientific/institutional approval and journal submission remain separate.",
       "governance": {
         "read_first": "researchers/saugat-paneru/AGENTS.md",
         "engine_protocol": "docs/RESEARCHER_ENGINE_READ_FIRST.md",
