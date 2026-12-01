@@ -9,7 +9,7 @@ def build_document_pages(out):
     categories="".join('<li>'+esc(a)+': '+str(b)+'</li>' for a,b in c["categories"])
     enterprise=('<main class="wrap hero"><div class="eyebrow">A9 · Document Engineering</div><h1>Enterprise Documents</h1>'
       '<p class="lead">Contracts, experience letters, salary agreements, quotations, purchase orders, vouchers, estimates and proposals. '
-      'One reusable code library for Fishtail, Rohini, Paila Pilates and other organizations; restricted source records remain in Drive.</p>'
+      'One reusable code library for Fishtail, Rohini, Paila Pilates and other organizations; restricted source records remain in Drive.</p><p>Enterprise Writing owns reusable templates and private client-specific authoring projects. For issued client PDFs, received drawings and registered project document links, visit <a href="https://fabingurung.github.io/jp-field-desk-library/">Desk Resources</a>. Company stationery is retrieved from the Desk-owned branding library; estimating calculations remain with JP Cost Estimation.</p>'
       '<section class="section"><h2>Reusable source templates</h2>'
       '<p>The fourteen linked v3 files are pinned layout inputs. New generated working documents are unzipped folders with main.tex and independently editable sections; compile only main.tex.</p>'
       '<div class="grid">'+cards+'</div></section>'
