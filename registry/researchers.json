@@ -297,15 +297,15 @@
       "topic_short_name": null,
       "drive": {
         "discussion_google_doc_id": null,
-        "working_pdf_drive_id": "1LsyNz2au0zSKUj3XYNCSA9VDi7fSDaL5",
+        "working_pdf_drive_id": "1OjQdJ39i5DvRQyqF5xVtjv2w23G42dj6",
         "presentation_pdf_drive_id": "1v69W_fpUdj1KcLMkZ-oodFM6A32ub7rz",
         "presentation_pptx_drive_id": "10JVLxc4uurPX5L0TLmH2AW9rGRgXNGxU",
-        "latex_source_package_drive_id": "19oiQnsF5HvLm_apVxDYhZKPSuUlF7B-e",
+        "latex_source_package_drive_id": "1StUGutdn4eEgh-MXvtTdSMFN6ZssrW1V",
         "word_review_derivative_drive_id": "1PwwbW731STTdy5E8yM5KZOonHZEGdQvH",
         "project_root_drive_id": "1HJBXi0axr4Y4A-GKv23qhtYeDW6KIwUq",
         "latex_working_folder_drive_id": "12PGwhvFK_QL3rM-nzJ9a1otZqm7GtpKb",
         "latex_working_entrypoint_drive_id": "1df_hnEF2p19bJlZScymo2RYuMddNVwYy",
-        "current_latex_source_archive_drive_id": "19oiQnsF5HvLm_apVxDYhZKPSuUlF7B-e"
+        "current_latex_source_archive_drive_id": "1StUGutdn4eEgh-MXvtTdSMFN6ZssrW1V"
       },
       "lanes": {
         "discussion": {
@@ -321,7 +321,7 @@
           "content_policy": "TYPESCRIPT_YAML_JSON_HTML_CSS_SVG_SOURCE_ONLY"
         }
       },
-      "public_note": "R3.13 (3 December 2026) — current working thesis for submission preparation, 97 pages, with corrected rainfall inputs, sampling dates, elevations and recalculated grouped model results. Complete modular LaTeX (145 files) and current analysis are in the linked Drive source folder. Presentation and Word review derivative are historical, not updated to R3.13. Scientific qualifications remain in the thesis; institutional acceptance and Git manuscript-source admission are separate.",
+      "public_note": "R3.14 (3 December 2026) — current working thesis for submission preparation, 102 pages, incorporating the 17-point manuscript revision. The modular source (143 files), current data and reproducible grouped analytical results are available in the linked Drive folder. Presentation and Word review derivative are historical. Institutional certification and Git manuscript-source admission are separate.",
       "governance": {
         "read_first": "researchers/anil-neupane/AGENTS.md",
         "engine_protocol": "docs/RESEARCHER_ENGINE_READ_FIRST.md",
