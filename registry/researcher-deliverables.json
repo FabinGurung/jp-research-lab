@@ -727,6 +727,60 @@
         }
       },
       "release_receipt": null
+    },
+    {
+      "researcher_id": "RSH-013",
+      "slug": "priyeshchandr-neupane",
+      "contract": "controls/academic-writing/research-deliverables.json",
+      "status": "CONTRACT_ENROLLED__ARTIFACT_MIGRATION_AND_RELEASE_NOT_CERTIFIED",
+      "roles": {
+        "submission_latex": {
+          "assessment": "UNVERIFIED",
+          "discovery_refs": [],
+          "meaning": "Pointer discovery only; resolve populated original and provider revision before use."
+        },
+        "submission_pdf": {
+          "assessment": "UNVERIFIED",
+          "discovery_refs": [],
+          "meaning": "Pointer discovery only; resolve populated original and provider revision before use."
+        },
+        "submission_google_doc": {
+          "assessment": "UNVERIFIED",
+          "discovery_refs": [],
+          "meaning": "Pointer discovery only; resolve populated original and provider revision before use."
+        },
+        "presentation_source": {
+          "assessment": "UNVERIFIED",
+          "discovery_refs": [],
+          "meaning": "Pointer discovery only; resolve populated original and provider revision before use."
+        },
+        "presentation_pptx": {
+          "assessment": "UNVERIFIED",
+          "discovery_refs": [],
+          "meaning": "Pointer discovery only; resolve populated original and provider revision before use."
+        },
+        "audit_google_doc": {
+          "assessment": "UNVERIFIED",
+          "discovery_refs": [],
+          "meaning": "Pointer discovery only; resolve populated original and provider revision before use."
+        },
+        "discussion_google_doc": {
+          "assessment": "UNVERIFIED",
+          "discovery_refs": [],
+          "meaning": "Pointer discovery only; resolve populated original and provider revision before use."
+        },
+        "analysis_notebook": {
+          "assessment": "UNVERIFIED",
+          "discovery_refs": [],
+          "meaning": "Pointer discovery only; resolve populated original and provider revision before use."
+        },
+        "intake_google_sheet": {
+          "assessment": "UNVERIFIED",
+          "discovery_refs": [],
+          "meaning": "Pointer discovery only; resolve populated original and provider revision before use."
+        }
+      },
+      "release_receipt": null
     }
   ]
 }
