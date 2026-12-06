@@ -179,6 +179,9 @@ def main():
                 "LaTeX source package", "Formatting preview source ZIP")]
         if r["slug"] == "shisheer-kc":
             rows = [(label, fid) for label, fid in rows if label not in ("LaTeX source package", "Formatting preview source ZIP")]
+            if drive.get("latest_supplied_presentation_layout_pptx_drive_id"):
+                rows = [("Earlier presentation PDF (historical)", fid) if label == "Presentation PDF" else ("Earlier presentation PPTX (historical)", fid) if label == "Presentation PPTX" else (label, fid) for label, fid in rows]
+                rows.insert(0, ("Latest supplied presentation PPTX — methodology layout revised 6 Dec 2026 (formatting only)", drive["latest_supplied_presentation_layout_pptx_drive_id"]))
         # Optional verified CURRENT links are additive; historical Drive rows remain intact.
         if drive.get("current_compiled_pdf_drive_id"):
             rows.insert(2, ("Latest CURRENT thesis PDF", drive["current_compiled_pdf_drive_id"]))
