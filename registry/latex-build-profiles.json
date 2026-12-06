@@ -201,6 +201,23 @@
       "special_modes": [
         "DOCX_FIRST_NOT_AUTOMATIC_LATEX_CONVERSION"
       ]
+    },
+    {
+      "researcher_id": "RSH-013",
+      "researcher_slug": "priyeshchandr-neupane",
+      "source_root": "researchers/priyeshchandr-neupane/latex/manuscript",
+      "entrypoint": "researchers/priyeshchandr-neupane/latex/manuscript/main.tex",
+      "project_manifest": null,
+      "document_stage": "OWNING_PROJECT_AUTHORITY_REQUIRED",
+      "citation_style": "OWNING_PROJECT_AUTHORITY_REQUIRED",
+      "source_admission": "HOLD_UNLESS_INDIVIDUAL_GOVERNED_CONTROL_VERIFIES",
+      "compile_on_push": false,
+      "runner_provisioned": false,
+      "scientific_approval": "NOT_INFERRED",
+      "production_permission": "NOT_GRANTED",
+      "special_modes": [
+        "DOCX_FIRST_NOT_AUTOMATIC_LATEX_CONVERSION"
+      ]
     }
   ]
 }

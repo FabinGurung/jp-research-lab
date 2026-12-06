@@ -543,6 +543,46 @@
         "sequence_register": "registry/researcher-latex-sequences.json",
         "deliverable_contract": "controls/academic-writing/research-deliverables.json"
       }
+    },
+    {
+      "researcher_id": "RSH-013",
+      "slug": "priyeshchandr-neupane",
+      "display_name": "Priyeshchandr Neupane",
+      "qa_status": "TITLE_VERIFIED_OTHER_POINTERS_HOLD",
+      "topic_title": "Assessment of Construction and Demolition Waste Generation and Sustainable Management Practices: A Case Study of Pokhara Metropolitan City, Nepal",
+      "topic_short_name": "Construction and Demolition Waste Management in Pokhara",
+      "drive": {
+        "discussion_google_doc_id": null,
+        "working_pdf_drive_id": null,
+        "working_thesis_docx_drive_id": null,
+        "presentation_pdf_drive_id": null,
+        "presentation_pptx_drive_id": null,
+        "latex_source_package_drive_id": null,
+        "project_root_drive_id": null,
+        "artifact_sync_audit_google_doc_id": null
+      },
+      "lanes": {
+        "discussion": {
+          "branch": "researcher/priyeshchandr-neupane/discussion",
+          "content_policy": "GOOGLE_DOC_ID_AND_MACHINE_POINTERS_ONLY"
+        },
+        "latex": {
+          "branch": "researcher/priyeshchandr-neupane/latex",
+          "content_policy": "LATEX_AND_BUILD_CODE_ONLY"
+        },
+        "presentation": {
+          "branch": "researcher/priyeshchandr-neupane/presentation",
+          "content_policy": "TYPESCRIPT_YAML_JSON_HTML_CSS_SVG_SOURCE_ONLY"
+        }
+      },
+      "public_note": "DOCX-first MSc Sanitary Engineering thesis. Original files and partial editorial PDF R01 preserved in Drive. Public file links withheld pending sharing clearance. No LaTeX source admitted; similarity, scientific and university approval unverified.",
+      "governance": {
+        "read_first": "researchers/priyeshchandr-neupane/AGENTS.md",
+        "engine_protocol": "docs/RESEARCHER_ENGINE_READ_FIRST.md",
+        "inheritance_registry": "registry/latex-inheritance.json",
+        "sequence_register": "registry/researcher-latex-sequences.json",
+        "deliverable_contract": "controls/academic-writing/research-deliverables.json"
+      }
     }
   ]
 }

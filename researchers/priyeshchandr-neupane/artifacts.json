@@ -1,0 +1,20 @@
+{
+  "researcher_id": "RSH-013",
+  "slug": "priyeshchandr-neupane",
+  "status": "PARTIAL_EDITORIAL__SIMILARITY_NOT_VERIFIED",
+  "date": "2026-12-06",
+  "source_format": "DOCX_FIRST",
+  "originals_preserved": true,
+  "original_pdf_pages": 123,
+  "editorial_revision": {
+    "revision": "R01",
+    "pages": 123,
+    "segments": 119,
+    "scope": "Abstract and substantial Chapter 1–2 prose; other chapters not edited",
+    "method": "Fixed-layout PDF text revision; not a revised DOCX compilation",
+    "sha256": "9a58b6d2bb61d92af98f894394a592a382c90d155e9b97362b60e624eab8abb2",
+    "similarity_score": null
+  },
+  "drive_custody": "VERIFIED__PUBLIC_POINTERS_WITHHELD",
+  "release": "HOLD"
+}
