@@ -16,8 +16,8 @@
     },
     "researchers": {
       "type": "array",
-      "minItems": 12,
-      "maxItems": 12,
+      "minItems": 13,
+      "maxItems": 13,
       "items": {
         "type": "object",
         "required": [
@@ -33,5 +33,5 @@
       }
     }
   },
-  "description": "Twelve separately registered researcher identities, including Sandip Gurung RSH-012 (verified 2026-10-30); historical audit counts remain historical."
+  "description": "Thirteen distinct registered researcher identities; admission and release are independently governed."
 }

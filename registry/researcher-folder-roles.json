@@ -20,7 +20,7 @@
     "90_LEGACY_ARCHIVE"
   ],
   "verified_root_count": 11,
-  "registered_researcher_count": 12,
+  "registered_researcher_count": 13,
   "records": [
     {
       "researcher_id": "RSH-001",
@@ -1742,6 +1742,133 @@
       "a9_local_registry_status": "NOT_VERIFIED_OR_NOT_REQUIRED",
       "a9_main_sync_status": "UNVERIFIED_NO_AUTO_ACK",
       "scientific_source_mutated": false
+    },
+    {
+      "researcher_id": "RSH-013",
+      "researcher_slug": "priyeshchandr-neupane",
+      "project_id": null,
+      "project_identity_status": "CANONICAL_PROJECT_ID_NOT_VERIFIED",
+      "project_registry_key": "RSH-013::PRIMARY_THESIS",
+      "existing_project_root_drive_id": null,
+      "current_project_root_name": null,
+      "root_status": "HOLD_NO_VERIFIED_ROOT",
+      "roles": [
+        {
+          "logical_role": "00_PROJECT_CONTROL",
+          "existing_drive_folder_id": null,
+          "current_name": null,
+          "approved_alias": null,
+          "proposed_alias": null,
+          "status": "HOLD_ROOT_UNVERIFIED",
+          "action": "HOLD_NO_AUTOCREATE",
+          "requires_owning_researcher_approval": true,
+          "physical_mutation_performed": false
+        },
+        {
+          "logical_role": "00_LOCAL_LIBRARY",
+          "existing_drive_folder_id": null,
+          "current_name": null,
+          "approved_alias": null,
+          "proposed_alias": null,
+          "status": "HOLD_ROOT_UNVERIFIED",
+          "action": "HOLD_NO_AUTOCREATE",
+          "requires_owning_researcher_approval": true,
+          "physical_mutation_performed": false
+        },
+        {
+          "logical_role": "01_SOURCE_ORIGINALS",
+          "existing_drive_folder_id": null,
+          "current_name": null,
+          "approved_alias": null,
+          "proposed_alias": null,
+          "status": "HOLD_ROOT_UNVERIFIED",
+          "action": "HOLD_NO_AUTOCREATE",
+          "requires_owning_researcher_approval": true,
+          "physical_mutation_performed": false
+        },
+        {
+          "logical_role": "02_LATEX_WORKING",
+          "existing_drive_folder_id": null,
+          "current_name": null,
+          "approved_alias": null,
+          "proposed_alias": null,
+          "status": "HOLD_ROOT_UNVERIFIED",
+          "action": "HOLD_NO_AUTOCREATE",
+          "requires_owning_researcher_approval": true,
+          "physical_mutation_performed": false
+        },
+        {
+          "logical_role": "03_PDF_BUILDS",
+          "existing_drive_folder_id": null,
+          "current_name": null,
+          "approved_alias": null,
+          "proposed_alias": null,
+          "status": "HOLD_ROOT_UNVERIFIED",
+          "action": "HOLD_NO_AUTOCREATE",
+          "requires_owning_researcher_approval": true,
+          "physical_mutation_performed": false
+        },
+        {
+          "logical_role": "04_PPTX",
+          "existing_drive_folder_id": null,
+          "current_name": null,
+          "approved_alias": null,
+          "proposed_alias": null,
+          "status": "HOLD_ROOT_UNVERIFIED",
+          "action": "HOLD_NO_AUTOCREATE",
+          "requires_owning_researcher_approval": true,
+          "physical_mutation_performed": false
+        },
+        {
+          "logical_role": "05_DATA_FIGURES",
+          "existing_drive_folder_id": null,
+          "current_name": null,
+          "approved_alias": null,
+          "proposed_alias": null,
+          "status": "HOLD_ROOT_UNVERIFIED",
+          "action": "HOLD_NO_AUTOCREATE",
+          "requires_owning_researcher_approval": true,
+          "physical_mutation_performed": false
+        },
+        {
+          "logical_role": "06_REVIEW_QA",
+          "existing_drive_folder_id": null,
+          "current_name": null,
+          "approved_alias": null,
+          "proposed_alias": null,
+          "status": "HOLD_ROOT_UNVERIFIED",
+          "action": "HOLD_NO_AUTOCREATE",
+          "requires_owning_researcher_approval": true,
+          "physical_mutation_performed": false
+        },
+        {
+          "logical_role": "07_FINAL_DELIVERABLES",
+          "existing_drive_folder_id": null,
+          "current_name": null,
+          "approved_alias": null,
+          "proposed_alias": null,
+          "status": "HOLD_ROOT_UNVERIFIED",
+          "action": "HOLD_NO_AUTOCREATE",
+          "requires_owning_researcher_approval": true,
+          "physical_mutation_performed": false
+        },
+        {
+          "logical_role": "90_LEGACY_ARCHIVE",
+          "existing_drive_folder_id": null,
+          "current_name": null,
+          "approved_alias": null,
+          "proposed_alias": null,
+          "status": "HOLD_ROOT_UNVERIFIED",
+          "action": "HOLD_NO_AUTOCREATE",
+          "requires_owning_researcher_approval": true,
+          "physical_mutation_performed": false
+        }
+      ],
+      "researcher_specific_extensions": [],
+      "a9_local_registry_status": "NOT_VERIFIED_OR_NOT_REQUIRED",
+      "a9_main_sync_status": "UNVERIFIED_NO_AUTO_ACK",
+      "scientific_source_mutated": false,
+      "private_custody_status": "PROVIDER_VERIFIED__PUBLIC_POINTERS_WITHHELD"
     }
   ],
   "unregistered_sibling_exclusions": [

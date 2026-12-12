@@ -615,6 +615,17 @@
         "status": "BASELINE_VERIFICATION_REQUIRED"
       },
       "reservations": []
+    },
+    {
+      "researcher_id": "RSH-013",
+      "slug": "priyeshchandr-neupane",
+      "baseline": {
+        "last_historical_sequence": null,
+        "source_path": null,
+        "source_ref": null,
+        "status": "BASELINE_VERIFICATION_REQUIRED"
+      },
+      "reservations": []
     }
   ],
   "qa": {
