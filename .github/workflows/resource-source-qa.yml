@@ -17,6 +17,11 @@ jobs:
           python-version: '3.12'
       - name: Validate public-safe source and manifest
         run: python scripts/validate_repo.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned offline Three.js modules
+        run: npm install --no-save --no-package-lock --ignore-scripts three@0.164.1
       - name: Build source preview
         run: python scripts/build_site.py --out dist
       - name: Validate generated website

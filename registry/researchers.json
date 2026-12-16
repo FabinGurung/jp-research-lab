@@ -90,7 +90,7 @@
       "slug": "nabin-bista",
       "display_name": "Nabin Bista",
       "qa_status": "TITLE_VERIFIED_OTHER_POINTERS_HOLD",
-      "topic_title": "Seismic Fragility and Soil–Structure Interaction Based Performance Assessment of Mid-size General Hospital Buildings in Nepal",
+      "topic_title": "Seismic Fragility and Soil-Structure Interaction Based Performance Assessment of Mid-size General Hospital Buildings in Nepal",
       "topic_short_name": null,
       "drive": {
         "discussion_google_doc_id": "1eLsGVmUxMyHx0QKeQv25SiR325c8jy3grfdXmkkz9xk",
@@ -101,8 +101,8 @@
         "thesis_google_doc_id": "1v5QKdtwFVmvl5QVhq1jaWSdKfXj1YidGxNzzpKVu-hU",
         "presentation_google_slides_drive_id": "1mS98aVngfuFJMaW9z9EmhQT-3QspRKW7NhgRwF9T8F4",
         "project_root_drive_id": "1qOn2pyJ4GFgQLf_wdJ7fEqB6MWBOAPp3",
-        "current_compiled_pdf_drive_id": "199DQW3Qan-jOpkO2PL3v-uKI_qJ6lu93",
-        "current_latex_source_archive_drive_id": "1noTWs5mOFjn10-i3rVSBbWlex1C12CJB",
+        "current_compiled_pdf_drive_id": "13beLy7N55TkgmMY1dzRpuK9hutmKFtjO",
+        "current_latex_source_archive_drive_id": "1XrUsz38STZ_2dliEOnxyNjlioYckuuKx",
         "qa_build02_pdf_drive_id": "1_FHsrt9FlhYhn2dBy0Ptq24HLqDCbGjQ",
         "qa_build02_source_zip_drive_id": "1cWquSDwDglFjBCdVKbjsdKk9BgfVW8lJ",
         "seq051_source_reported_compiled_pdf_drive_id": "1acStTowwFusRZuJqmXH95L_k2PLoXwaX",
@@ -116,7 +116,9 @@
         "seq055_full_compiled_pdf_drive_id": "1k-YThec6zSPFeV_lcQc-dMw_uJ6Xz9Kk",
         "seq055_complete_latex_zip_drive_id": "1wV_of5RgPfA_M45iYcIHTjg1UDHsyqZl",
         "seq056_full_compiled_pdf_drive_id": "1FA9yi6LSHAMkJ0sAo8pykn9_YgSTfaTW",
-        "seq056_complete_latex_zip_drive_id": "14kVarX0KLPKO4BqFbhJ-b9i82QFa39fd"
+        "seq056_complete_latex_zip_drive_id": "14kVarX0KLPKO4BqFbhJ-b9i82QFa39fd",
+        "historical_seq049_compiled_pdf_drive_id": "199DQW3Qan-jOpkO2PL3v-uKI_qJ6lu93",
+        "historical_seq049_latex_source_archive_drive_id": "1noTWs5mOFjn10-i3rVSBbWlex1C12CJB"
       },
       "lanes": {
         "discussion": {
@@ -132,9 +134,9 @@
           "content_policy": "TYPESCRIPT_YAML_JSON_HTML_CSS_SVG_SOURCE_ONLY"
         }
       },
-      "public_note": "Latest separately compiled Nabin thesis LATEX_SEQ055 (81 A4 pages). Abstract heading restored; full researcher-style writing revised in Chapters1–5. 14 new analytical figures directly chart modal, response-spectrum displacement/drift/base/storey shear, gravity-combination settlement, reaction and beam/column envelopes, alongside 32 earlier source charts. Scientific outlier/source-label provenance remains in the Google Docs audit rather than operational prose inside the thesis. No physical as-built safety certification; old stable CURRENT PDF and prior releases remain preserved.",
-      "git_source_manifest_path": "researchers/nabin-bista/latex/source-and-drive-manifest.json",
-      "git_source_status": "LATEX_SEQ056_TABLE4_6_BLOCK1_BLOCK4_SOURCE_DOCX_CORRECTION_81P_OLD_CURRENT_PRESERVED",
+      "public_note": "LATEX_SEQ087 — released CURRENT black-book working thesis: 106 pages, 22 tables, 88 figure captions. Exact historical PR #243 closeout, verified same-ID PDF/source ZIP and immutable archives. Only the List of Tables formatting changed from SEQ086. Technical QA does not constitute scientific approval, university certification or final submission.",
+      "git_source_manifest_path": "researchers/nabin-bista/latex/versions/CURRENT.json",
+      "git_source_status": "LATEX_SEQ087 — CURRENT; verified 106-page PDF and complete source; milestone tag pending provider verification.",
       "next_handoff_prompt_path": "researchers/nabin-bista/latex/prompts/SEQ050_ALL_OCTOBER_SUBMISSIONS_SOURCE_TO_PDF_READ_FIRST.md",
       "open_task_issue_numbers": [
         51,
@@ -147,7 +149,8 @@
         "inheritance_registry": "registry/latex-inheritance.json",
         "sequence_register": "registry/researcher-latex-sequences.json",
         "deliverable_contract": "controls/academic-writing/research-deliverables.json"
-      }
+      },
+      "historical_git_source_manifest_path": "researchers/nabin-bista/latex/source-and-drive-manifest.json"
     },
     {
       "researcher_id": "RSH-004",

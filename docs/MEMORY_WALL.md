@@ -199,3 +199,7 @@ Follow the [execution and versioning guide](RESEARCHER_DELIVERABLES_READ_FIRST.m
 and [researcher resume command](../prompts/RESUME_RESEARCHER_DELIVERABLES.md).
 This inherits A7's permanent live-ID, enumerated PRE/POST, append-only history and
 restore-in-place policy without editing A7 or certifying existing artifacts.
+
+## Nabin Bista RSH-003 — black-book thesis milestone (16 December 2026)
+
+LATEX_SEQ087 remains the current verified working thesis: 106 pages, 22 tables, 88 figure captions, 589 source ZIP entries, A7 archive event 000030. The accepted historical source/closeout target is exactly `8801ab769be37d4357d897ee0c4ea8efefc1b912` (PR #243), not the later portal main commit. Use the [owning CURRENT](../researchers/nabin-bista/latex/versions/CURRENT.json) and [reconciliation record](../researchers/nabin-bista/latex/releases/SEQ087_MILESTONE_RECONCILIATION_20261216.json) to resolve the separate annotated milestone tag and Release readback; pending status is not success. Preserve the historical source/receipt files and reservation ledger. The permanent PDF/ZIP and both immutable POST archives match the accepted SHA-256 and sizes in fresh provider metadata; prior full download verification is recorded separately. The historical source subtree and tested shared-style pin are unchanged. No new LaTeX sequence, build, scientific approval, institutional certification, journal manuscript or A7 write is implied by this metadata-only closure. The independent journal manuscript retains its own sequence and authority.
