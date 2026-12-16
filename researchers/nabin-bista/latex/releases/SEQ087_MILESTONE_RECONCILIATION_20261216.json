@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "researcher_id": "RSH-003",
+  "release": "LATEX_SEQ087",
+  "parent": "LATEX_SEQ086",
+  "a7_event": "000030",
+  "event_type": "METADATA_ONLY_MILESTONE_RECONCILIATION",
+  "observed_date_npt": "2026-12-16",
+  "a7_register_version": "V000031",
+  "read_only_a7": true,
+  "preflight_main_sha": "0403ceddca039d4ec42c87091bf2dbc03fd54652",
+  "original_source_pr": 242,
+  "original_final_closeout_pr": 243,
+  "tag_target_commit": "8801ab769be37d4357d897ee0c4ea8efefc1b912",
+  "active_source_path": "researchers/nabin-bista/latex/manuscript/seq057-r1",
+  "active_source_tree_sha": "b708c95608024a51ea33cb7d1d756420396a0eec",
+  "pinned_shared_style_blob": "6deb30ec415fd386de104c0b7248eb9ea8b98ece",
+  "historical_final_checks": {
+    "repository_validation": 41661415659,
+    "source_gate": 41661415807,
+    "pages": 41661415681,
+    "conclusion": "success"
+  },
+  "preflight_main_checks": {
+    "repository_validation": 47657512008,
+    "pages": 47657512003,
+    "browser_qa": 47657512012,
+    "conclusion": "success"
+  },
+  "drive_provider_readback": {
+    "permanent_pdf_sha256": "3c1d0f296df08e129ae2e05ee9a789826a005b183f5ba6263957d6dfda46c1e7",
+    "immutable_post_pdf_sha256": "3c1d0f296df08e129ae2e05ee9a789826a005b183f5ba6263957d6dfda46c1e7",
+    "pdf_bytes": 11542114,
+    "permanent_zip_sha256": "9691a249d08cda2dc5cffd5e0cde90fd0d76ebeeab5ce003f7baac94ebd199c6",
+    "immutable_post_zip_sha256": "9691a249d08cda2dc5cffd5e0cde90fd0d76ebeeab5ce003f7baac94ebd199c6",
+    "zip_bytes": 98017278,
+    "final_readback_receipt_sha256": "d75ae3b00ab8dd54e9dd94c490dfed3f9f512877e1dd0f6582d5c32c9970b7f8",
+    "final_audit_snapshot_verified": true,
+    "method": "Current Drive metadata SHA-256 and size for all four binary files, prior downloaded SHA-256 checks corroborated in final audit and receipt. No new download or recompilation claimed.",
+    "stable_ids_preserved": true
+  },
+  "pages": 106,
+  "tables": 22,
+  "figure_captions": 88,
+  "source_zip_entries": 589,
+  "scientific_approval": null,
+  "academic_certification": null,
+  "scope": "Technical working-thesis milestone; no manuscript, shared template, Drive binaries, archive sequence, scientific inputs, or independent journal manuscript change.",
+  "tag": "nabin-bista-latex-seq087",
+  "tag_and_release_state": "PENDING_PROVIDER_VERIFICATION",
+  "historical_record_preservation": "Original seq087.json, release record, source-merge readback record, and reservation ledger remain immutable. This supplement records the final PR 243 CI rather than PR 242 source-merge CI. Drive receipt and audit snapshot identities are retained in existing private custody."
+}
