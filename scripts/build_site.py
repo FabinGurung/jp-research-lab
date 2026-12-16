@@ -211,6 +211,11 @@ def main():
             rows.insert(0, ("NEWEST thesis PDF — LATEX_SEQ056 (Table 4.6 correction)", drive["seq056_full_compiled_pdf_drive_id"]))
         if drive.get("seq056_complete_latex_zip_drive_id"):
             rows.insert(1, ("LATEX_SEQ056 complete LaTeX source ZIP", drive["seq056_complete_latex_zip_drive_id"]))
+        if r["slug"] == "nabin-bista":
+            # Only the owning CURRENT is authoritative; older admitted links remain historical.
+            rows = [(label.replace("NEWEST", "Historical").replace("Working thesis PDF", "Earlier working thesis PDF").replace("LaTeX source package", "Earlier LaTeX source package") if label.startswith("NEWEST") or label in ("Working thesis PDF", "LaTeX source package") else label, fid) for label, fid in rows]
+            rows = [("LATEX_SEQ087 CURRENT thesis PDF (106 pages)" if label == "Latest CURRENT thesis PDF" else "LATEX_SEQ087 CURRENT complete LaTeX ZIP" if label == "Latest corrected LaTeX source ZIP (Drive)" else label, fid) for label, fid in rows]
+            rows.extend([("Historical SEQ049 compiled PDF", drive.get("historical_seq049_compiled_pdf_drive_id")), ("Historical SEQ049 source ZIP", drive.get("historical_seq049_latex_source_archive_drive_id"))])
         def _researcher_drive_link(label, file_id):
             if not file_id:
                 return '<span class="badge">ON HOLD</span>'
@@ -261,11 +266,20 @@ def main():
             source_state = r.get("git_source_status", "Source imported; independent PDF QA pending")
             git_source_url = REPO_URL + "/blob/main/" + source_path
             body = body.replace("</main>", '<section class="section"><h2>Versioned thesis source</h2><p><a href="' + esc(git_source_url) + '">Open Nabin thesis source manifest in GitHub →</a></p><p class="muted">' + esc(source_state) + '</p></section></main>')
+        if r["slug"] == "nabin-bista":
+            current = load(Path("researchers/nabin-bista/latex/versions/CURRENT.json"))
+            milestone = current.get("milestone", {})
+            if milestone:
+                tag_status = esc(milestone.get("state", "UNVERIFIED"))
+                target_url = REPO_URL + "/commit/" + milestone["target_commit"]
+                release_link = ('<p><a href="' + esc(milestone["release_url"]) + '">Verified annotated milestone Release →</a></p>') if milestone.get("release_url") else ""
+                body = body.replace("</main>", '<section class="section"><h2>Black-book thesis milestone</h2><p><strong>' + esc(current["latex_current_working_release"]) + '</strong> — ' + esc(str(current["pages"])) + ' pages. ' + tag_status + '.</p><p><a href="' + esc(target_url) + '">Exact historical closeout commit →</a></p>' + release_link + '<p>Technical working-thesis release; scholarly approval and journal manuscript are separate.</p></section></main>')
         if r.get("next_handoff_prompt_path"):
             handoff_url = REPO_URL + "/blob/main/" + r["next_handoff_prompt_path"]
             issue_numbers = r.get("open_task_issue_numbers", [])
             issue_list = "".join('<li><a href="' + esc(REPO_URL + "/issues/" + str(v)) + '">Task #' + esc(str(v)) + '</a></li>' for v in issue_numbers)
-            body = body.replace("</main>", '<section class="section"><h2>Researcher release handoff and pending tasks</h2><p><a href="' + esc(handoff_url) + '">Read complete LaTeX source-to-PDF inclusion plan</a></p><p>Intake material is not yet an approved thesis release. See tracked scientific and figure-completeness tasks before proposing a new PDF.</p><ul>' + issue_list + '</ul></section></main>')
+            handoff_notice = "Historical intake plan; the owning CURRENT above supersedes its old thesis baseline. Scientific and institutional approval remain separate." if r["slug"] == "nabin-bista" else "Intake material is not yet an approved thesis release. See tracked scientific and figure-completeness tasks before proposing a new PDF."
+            body = body.replace("</main>", '<section class="section"><h2>Researcher release handoff and pending tasks</h2><p><a href="' + esc(handoff_url) + '">Read complete LaTeX source-to-PDF inclusion plan</a></p><p>' + esc(handoff_notice) + '</p><ul>' + issue_list + '</ul></section></main>')
         if drive.get("project_root_drive_id"):
             folder_url="https://drive.google.com/drive/folders/"+drive["project_root_drive_id"]
             body=body.replace("</main>",'<section class="section"><h2>Canonical project folder</h2><p><a href="'+esc(folder_url)+'">Open complete Google Drive project cabinet →</a></p><p>GitHub contains public-safe source and pointers; the Drive folder contains original/compiled researcher documents subject to Drive permissions.</p></section></main>')
