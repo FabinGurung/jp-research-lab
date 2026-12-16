@@ -66,6 +66,11 @@ def build_academic_portal(out):
     publication=load(Path("controls/document-publication.policy.json"))
     rule_items="".join("<li>"+esc(rule)+"</li>" for rule in publication["rules"])
     memory=('<main class="wrap hero"><h1>Memory Wall — document authorship and publication</h1><p class="lead">'+esc(publication["principle"])+'</p><p>'+esc(publication["enterprise_equivalent"])+'</p><section class="section"><h2>Every new or revised document</h2><ol>'+rule_items+'</ol><p><a href="'+esc(publication["shared_drive_guide"])+'">Shared Google Drive guide</a> · <a href="'+esc(REPO_URL+"/blob/main/controls/document-publication.policy.json")+'">Machine-readable policy</a></p></section></main>')
+    nabin_current = load(Path("researchers/nabin-bista/latex/versions/CURRENT.json"))
+    nabin_milestone = nabin_current.get("milestone")
+    if nabin_milestone:
+        release_link = (' · <a href="' + esc(nabin_milestone["release_url"]) + '">Verified annotated Release</a>') if nabin_milestone.get("release_url") else ""
+        memory = memory.replace("</main>", '<section class="section"><h2>Nabin Bista — black-book thesis milestone</h2><p>' + esc(nabin_current["latex_current_working_release"]) + ' is the verified current working thesis. Annotated milestone status: ' + esc(nabin_milestone["state"]) + '.</p><p><a href="../researchers/nabin-bista/index.html">Researcher CURRENT and release evidence →</a>' + release_link + '</p><p>Preserve the exact accepted commit, stable Drive IDs and scientific approval boundaries. Journal manuscript source and sequence are independent.</p></section></main>')
     write(out, publication["website_route"], shell("Document publication Memory Wall", memory, 1))
     guide = load(Path("controls/latex/tower.json"))["mandatory_prebuild_20261127"]
     items = "".join("<li>" + esc(rule) + "</li>" for rule in guide["rules"])
