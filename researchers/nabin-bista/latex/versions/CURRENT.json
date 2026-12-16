@@ -31,7 +31,17 @@
   "milestone": {
     "tag": "nabin-bista-latex-seq087",
     "target_commit": "8801ab769be37d4357d897ee0c4ea8efefc1b912",
-    "state": "PENDING_ANNOTATED_TAG_AND_RELEASE_PROVIDER_READBACK",
-    "reconciliation_path": "researchers/nabin-bista/latex/releases/SEQ087_MILESTONE_RECONCILIATION_20261216.json"
+    "state": "VERIFIED_ANNOTATED_TAG_AND_RELEASE",
+    "reconciliation_path": "researchers/nabin-bista/latex/releases/SEQ087_MILESTONE_RECONCILIATION_20261216.json",
+    "tag_object_sha": "52f571d14b02a3e74cf5ec06a55c4bb6c7d9332b",
+    "tag_object_type": "tag",
+    "tag_signature_status": "UNSIGNED_ANNOTATED_TAG",
+    "release_id": 484077791,
+    "release_url": "https://github.com/FabinGurung/jp-research-lab/releases/tag/nabin-bista-latex-seq087",
+    "published_at_utc": "2026-12-16T00:26:22Z",
+    "release_workflow_run": 49683311562,
+    "release_workflow_head_sha": "cae91993b391a17be95a514f26d154c5ae13ca12",
+    "release_workflow_conclusion": "success",
+    "release_asset_count": 0
   }
 }
