@@ -19,7 +19,19 @@
   "pages": 106,
   "git_release_merged": true,
   "final_readback_receipt_drive_id": null,
-  "final_pages_run": 41660279886,
-  "final_pages_head_sha": "6bc1945afa9ba649c4753facdbb3b319a931f1da",
-  "final_readback_receipt_path": "researchers/nabin-bista/latex/releases/SEQ087_A7_000030_FINAL_READBACK_20261103.json"
+  "final_pages_run": 41661415681,
+  "final_pages_head_sha": "8801ab769be37d4357d897ee0c4ea8efefc1b912",
+  "final_readback_receipt_path": "researchers/nabin-bista/latex/releases/SEQ087_A7_000030_FINAL_READBACK_20261103.json",
+  "final_closeout_pr": 243,
+  "final_closeout_commit": "8801ab769be37d4357d897ee0c4ea8efefc1b912",
+  "final_validate_run": 41661415659,
+  "final_source_gate_run": 41661415807,
+  "final_readback_receipt_sha256": "d75ae3b00ab8dd54e9dd94c490dfed3f9f512877e1dd0f6582d5c32c9970b7f8",
+  "final_readback_receipt_disposition": "DRIVE_RECEIPT_VERIFIED__RESTRICTED_EVIDENCE_ID_NOT_REPUBLISHED",
+  "milestone": {
+    "tag": "nabin-bista-latex-seq087",
+    "target_commit": "8801ab769be37d4357d897ee0c4ea8efefc1b912",
+    "state": "PENDING_ANNOTATED_TAG_AND_RELEASE_PROVIDER_READBACK",
+    "reconciliation_path": "researchers/nabin-bista/latex/releases/SEQ087_MILESTONE_RECONCILIATION_20261216.json"
+  }
 }
