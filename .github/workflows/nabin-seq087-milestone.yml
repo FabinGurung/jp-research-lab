@@ -1,0 +1,91 @@
+name: Nabin RSH-003 LATEX_SEQ087 black-book milestone
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/nabin-seq087-milestone.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+  pull-requests: read
+concurrency:
+  group: nabin-seq087-milestone
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      TAG: nabin-bista-latex-seq087
+      TARGET: 8801ab769be37d4357d897ee0c4ea8efefc1b912
+      REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate repository and exact historical thesis identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/validate_repo.py
+          python scripts/latex/validate_shared.py
+          git merge-base --is-ancestor "$TARGET" HEAD
+          python - <<'PY'
+          import json, subprocess, os
+          from pathlib import Path
+          target = os.environ["TARGET"]
+          base = "researchers/nabin-bista/latex"
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True).strip()
+          current = json.loads(Path(base + "/versions/CURRENT.json").read_text())
+          released = json.loads(git("show", target + ":" + base + "/versions/seq087.json"))
+          assert released["researcher_id"] == "RSH-003"
+          assert released["release"] == current["latex_current_working_release"] == "LATEX_SEQ087"
+          assert released["parent"] == "LATEX_SEQ086" and released["a7_event"] == "000030"
+          assert released["status"] == "RELEASED" and released["scientific_approval"] is None
+          assert released["pages"] == 106 and released["source_entries"] == 589
+          assert released["local_qa"]["tables"] == 22 and released["local_qa"]["figures"] == 88
+          assert released["permanent_live_hash_readback"] and released["post_archive_hash_verified"]
+          assert released["pdf_sha256"] == current["pdf_sha256"] == "3c1d0f296df08e129ae2e05ee9a789826a005b183f5ba6263957d6dfda46c1e7"
+          assert released["source_zip_sha256"] == current["source_zip_sha256"] == "9691a249d08cda2dc5cffd5e0cde90fd0d76ebeeab5ce003f7baac94ebd199c6"
+          assert released["permanent_pdf_drive_id"] == current["permanent_pdf_drive_id"]
+          assert released["permanent_source_drive_id"] == current["permanent_source_zip_drive_id"]
+          path = base + "/manuscript/seq057-r1"
+          assert git("rev-parse", target + ":" + path) == git("rev-parse", "HEAD:" + path) == "b708c95608024a51ea33cb7d1d756420396a0eec"
+          assert git("rev-parse", target + ":controls/latex/template/pumlsc-shared.sty") == released["style_blob_sha"] == "6deb30ec415fd386de104c0b7248eb9ea8b98ece"
+          PY
+          [[ "$(gh api "repos/$REPO/pulls/243" --jq '.merged and .merge_commit_sha == "'"$TARGET"'"')" == "true" ]]
+          for run in 41661415659 41661415807 41661415681; do
+            [[ "$(gh api "repos/$REPO/actions/runs/$run" --jq '.head_sha == "'"$TARGET"'" and .conclusion == "success"')" == "true" ]]
+          done
+      - name: Create or verify immutable annotated tag and release
+        shell: bash
+        run: |
+          set -euo pipefail
+          remote="$(git ls-remote --refs origin "refs/tags/$TAG")"
+          if [[ -z "$remote" ]]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git tag -a "$TAG" "$TARGET" -m 'RSH-003 Nabin Bista LATEX_SEQ087: accepted 106-page black-book working thesis; A7 000030; no new scientific or university approval'
+            git push origin "refs/tags/$TAG"
+          fi
+          # Never retarget or overwrite an existing ref. Confirm annotation and peel.
+          git fetch origin "refs/tags/$TAG:refs/tags/$TAG"
+          [[ "$(git cat-file -t "refs/tags/$TAG")" == tag ]]
+          [[ "$(git rev-parse "$TAG^{commit}")" == "$TARGET" ]]
+          [[ "$(gh api "repos/$REPO/git/ref/tags/$TAG" --jq '.object.type')" == tag ]]
+          obj="$(gh api "repos/$REPO/git/ref/tags/$TAG" --jq '.object.sha')"
+          [[ "$(gh api "repos/$REPO/git/tags/$obj" --jq '.object.sha')" == "$TARGET" ]]
+          # Published notes intentionally contain only public-safe metadata, no private file IDs.
+          if ! gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then
+            gh release create "$TAG" -R "$REPO" --verify-tag --latest=false \
+              --title 'Nabin Bista — LATEX_SEQ087 black-book thesis milestone (106 pages)' \
+              --notes 'RSH-003 | LATEX_SEQ087 (parent SEQ086), A7 archive 000030. Exact historical closeout commit 8801ab769be37d4357d897ee0c4ea8efefc1b912 (PR #243). 106 pages, 22 tables, 88 figure captions, complete source archive 589 entries. Only the List of Tables prefix/label width changed; 105 other pages retained. Recorded packaged-build and exact-font QA, complete downloaded hash readback and fresh Drive provider hash verification. Final validation 41661415659, source gate 41661415807 and Pages 41661415681 succeeded. Full source bundle/PDF and private original assets remain in governed Drive; no attached private files or licensed fonts. This is a technical working-thesis milestone, not scientific approval, university certification, final submission or a journal manuscript release.'
+          fi
+          gh release view "$TAG" -R "$REPO" --json url,isDraft,isPrerelease,tagName --jq '{url,tagName,isDraft,isPrerelease}'
+          [[ "$(gh release view "$TAG" -R "$REPO" --json tagName,isDraft,isPrerelease --jq '.tagName == "'"$TAG"'" and (.isDraft|not) and (.isPrerelease|not)')" == true ]]
