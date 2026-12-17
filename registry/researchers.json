@@ -134,7 +134,7 @@
           "content_policy": "TYPESCRIPT_YAML_JSON_HTML_CSS_SVG_SOURCE_ONLY"
         }
       },
-      "public_note": "LATEX_SEQ087 — released CURRENT black-book working thesis: 106 pages, 22 tables, 88 figure captions. Exact historical PR #243 closeout, verified same-ID PDF/source ZIP and immutable archives. Only the List of Tables formatting changed from SEQ086. Technical QA does not constitute scientific approval, university certification or final submission.",
+      "public_note": "LATEX_SEQ087 — released CURRENT black-book working thesis: 106 pages, 22 tables, 88 figure captions. Exact historical PR #243 closeout, verified same-ID PDF/source ZIP and immutable archives. Only the List of Tables formatting changed from SEQ086. Technical QA does not constitute scientific approval, university certification or final submission. Separate journal manuscript MANUSCRIPT_SEQ001: technically verified author-review edition delivered privately; author and journal submission approval pending. Manuscript source, discussion, guidelines and version history remain in access-controlled Drive; no public preprint.",
       "git_source_manifest_path": "researchers/nabin-bista/latex/versions/CURRENT.json",
       "git_source_status": "LATEX_SEQ087 — CURRENT; verified 106-page PDF, complete source and annotated milestone Release at the accepted historical commit.",
       "next_handoff_prompt_path": "researchers/nabin-bista/latex/prompts/SEQ050_ALL_OCTOBER_SUBMISSIONS_SOURCE_TO_PDF_READ_FIRST.md",
