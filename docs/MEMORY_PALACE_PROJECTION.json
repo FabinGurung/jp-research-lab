@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "NATIVE_GOOGLE_DOC_REVIEWED_PROJECTION",
+  "owner": "FabinGurung/jp-research-lab",
+  "document_title_prefix": "Memory Palace — jp-research-lab — LIVE V000001",
+  "source_mode": "authorized manual export; owner review required; no private source identifier in Git",
+  "baseline_ref": "main",
+  "first_verified_date": "2026-12-23",
+  "files": {
+    "docs/MEMORY_WALL.md": {
+      "git_blob_sha": "b1296a019572cfac5c3fe422b8d47b1069f82b67",
+      "final_newline": true,
+      "sha256": "5c4af84c193a6e0636b2300a0e7917ab87043c5098904a0c990995baf66db77a"
+    },
+    "controls/document-publication.policy.json": {
+      "git_blob_sha": "a50fab2a4dbaf3cb32096dbee0ac04e15fa0b2fb",
+      "final_newline": true,
+      "sha256": "4696021b62aa3e12a97c65e3c26ce7a51d5e6f80d88ff4051b0714f74f371bcf"
+    }
+  },
+  "approved_export_sha256": "2cee387f309a7a4774d20d9f4b52a9a2356b748822ce8d785cb208481fada3d6"
+}
