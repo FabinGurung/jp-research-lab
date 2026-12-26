@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "researcher_id": "RSH-003",
+  "workstream": "journal_manuscript",
+  "sequence": "MANUSCRIPT_SEQ001",
+  "parent_thesis": "LATEX_SEQ087",
+  "parent_release_commit": "8801ab769be37d4357d897ee0c4ea8efefc1b912",
+  "status": "AUTHOR_REVIEW_EDITION_DELIVERED_PRIVATELY",
+  "date": "2026-12-17",
+  "journal_selection": "PROVISIONAL_STRUCTURES",
+  "technical_checks": {
+    "modular_compilation": "pass",
+    "flattened_compilation": "pass",
+    "page_count": 13,
+    "render_parity": "13/13",
+    "current_and_post_provider_checksum_parity": "pass"
+  },
+  "private_records": [
+    "current PDF",
+    "modular LaTeX source",
+    "flattened source",
+    "supplementary material",
+    "discussion and corrections",
+    "guidelines",
+    "version history"
+  ],
+  "private_ids_published": false,
+  "public_preprint": false,
+  "journal_submission": false,
+  "scientific_approval": null,
+  "author_approval": null,
+  "thesis_changed": false
+}
