@@ -27,7 +27,7 @@ required += ["controls/projects/safal-dawadi.latex.json","docs/LATEX_CONTROL_OWN
 for p in required:
     if not (ROOT/p).is_file(): errors.append(f"missing {p}")
 rows=researchers.get("researchers",[])
-if len(rows)!=12: errors.append(f"expected 12 researchers, got {len(rows)}")
+if len(rows)!=13: errors.append(f"expected 13 researchers, got {len(rows)}")
 ids=set(); slugs=set(); lane_names=set()
 for r in rows:
     if r.get("researcher_id") in ids: errors.append("duplicate researcher_id")

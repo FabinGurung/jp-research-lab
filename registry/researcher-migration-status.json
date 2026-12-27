@@ -182,6 +182,20 @@
       "drive_deletes": 0,
       "owner_local_registration": "NOT_ATTEMPTED",
       "main_ack": "NOT_ATTEMPTED"
+    },
+    {
+      "researcher_id": "RSH-013",
+      "slug": "priyeshchandr-neupane",
+      "root_drive_id": null,
+      "prompt_path": "prompts/researchers/RSH-013__priyeshchandr-neupane.md",
+      "state": "HOLD_ROOT_UNVERIFIED",
+      "user_trigger_observed": false,
+      "drive_moves": 0,
+      "drive_renames": 0,
+      "drive_archives": 0,
+      "drive_deletes": 0,
+      "owner_local_registration": "NOT_ATTEMPTED",
+      "main_ack": "NOT_ATTEMPTED"
     }
   ]
 }
