@@ -42,15 +42,15 @@ def build_academic_portal(out):
     nav = load(Path("registry/academic-family-navigation.v0.1.json"))
     tower = load(Path("controls/academic-writing/tower.json"))
     groups = []
-    for group in nav["groups"]:
+    for number, group in enumerate(nav["groups"], start=1):
         cards = "".join(
             '<article class="card"><h3>' + esc(item["title"]) + '</h3>'
             '<p>' + esc(item["description"]) + '</p>'
-            '<p><a href="../' + esc(item["route"]) + '/' + esc(item.get("file", "index.html")) + '">Open workspace →</a></p></article>'
+            '<p><a href="../' + esc(item["route"]) + '/' + esc(item.get("file", "index.html")) + '">Open ' + esc(item["title"]) + ' →</a></p></article>'
             for item in group["items"]
         )
-        groups.append('<section class="section"><h2>' + esc(group["group"]) + '</h2>'
-                      '<div class="grid">' + cards + '</div></section>')
+        groups.append('<section class="section" aria-labelledby="academic-group-' + str(number) + '"><h2 id="academic-group-' + str(number) + '">' + esc(group["group"]) + '</h2>'
+                      '<div class="grid">' + cards + '</div><p><a href="#academic-directory">Back to directory ↑</a></p></section>')
     # Public-only navigation: registry slugs and display names already published on researcher pages.
     people = {r["slug"]: r["display_name"] for r in load(Path("registry/researchers.json"))["researchers"]}
     project_groups = []
@@ -65,10 +65,18 @@ def build_academic_portal(out):
         project_groups.append('<article class="card"><h3>' + esc(group["group"]) + '</h3><ul>' + "".join(links) + '</ul></article>')
     if seen != set(people):
         raise ValueError("File cabinet does not include every registered researcher")
+    directory = ('<nav class="card" id="academic-directory" aria-label="Academic directory"><h2>Find your workspace</h2>'
+                 '<p><a href="../index.html">JP Research Lab home</a> · <a href="../enterprise-documents/index.html">Enterprise Documents</a></p>'
+                 '<ul><li><a href="#file-cabinet">Research file cabinet — by discipline</a></li>'
+                 + "".join('<li><a href="#academic-group-' + str(i) + '">' + esc(g["group"]) + '</a></li>' for i, g in enumerate(nav["groups"], start=1))
+                 + '<li><a href="#publication-rules">Document authorship and publication</a></li></ul>'
+                 '<h3>Researcher index — A–Z</h3><ul>'
+                 + "".join('<li><a href="../researchers/' + esc(slug) + '/index.html">' + esc(name) + '</a></li>' for slug, name in sorted(people.items(), key=lambda pair: pair[1].casefold()))
+                 + '</ul></nav>')
     cabinet = ('<section class="section" aria-labelledby="file-cabinet"><h2 id="file-cabinet">Research file cabinet</h2>'
                '<p>Choose a researcher by discipline. Each workspace separates discussion, LaTeX, presentations, evidence and version history. '
                'Private Drive files remain accessible only through their existing permissions; the portal is not the storage authority.</p>'
-               '<div class="grid">' + "".join(project_groups) + '</div></section>')
+               '<div class="grid">' + "".join(project_groups) + '</div><p><a href="#academic-directory">Back to directory ↑</a></p></section>')
     body = (
         '<main class="wrap hero"><div class="eyebrow">Academic Writing · Family Hub</div>'
         '<h1>Research, theses and academic controls</h1>'
@@ -77,9 +85,9 @@ def build_academic_portal(out):
         '<div class="notice"><strong>Preserved links:</strong> existing researcher and research URLs still work. '
         'Existing researcher URLs and active source locations are preserved; historical and unresolved intake is handled by the authorized Drive cabinet.</div>'
         '<p><a href="control-tower/index.html">Open the separate Academic Family Control Tower →</a></p>'
-        + cabinet + "".join(groups) + '</main>'
+        + directory + cabinet + "".join(groups) + '</main>'
     )
-    body=body.replace("</main>", '<section class="section"><h2>Document authorship and publication</h2><p><a href="../memory-wall/index.html">Read the shared Memory Wall</a></p></section></main>')
+    body=body.replace("</main>", '<section class="section"><h2 id="publication-rules">Document authorship and publication</h2><p><a href="../memory-wall/index.html">Read the shared Memory Wall</a></p></section></main>')
     write(out, "academic-writing/index.html", shell("Academic Writing", body, 1))
     publication=load(Path("controls/document-publication.policy.json"))
     rule_items="".join("<li>"+esc(rule)+"</li>" for rule in publication["rules"])
