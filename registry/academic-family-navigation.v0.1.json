@@ -4,13 +4,33 @@
   "preserve_legacy_urls": true,
   "groups": [
     {
-      "group": "Research workspaces",
+      "group": "Start here and find a project",
       "items": [
+        {
+          "title": "Start here",
+          "route": "start-here",
+          "description": "Guided research operating instructions"
+        },
+        {
+          "title": "Research search library",
+          "route": "search",
+          "description": "Research-only public-safe resource and history search"
+        },
         {
           "title": "Researchers",
           "route": "researchers",
           "description": "Individual research workspaces and source records"
         },
+        {
+          "title": "Academic workspace",
+          "route": "workspace",
+          "description": "Researcher working areas and tools"
+        }
+      ]
+    },
+    {
+      "group": "Research production and shared controls",
+      "items": [
         {
           "title": "Thesis infrastructure",
           "route": "thesis-infrastructure",
@@ -21,16 +41,6 @@
           "route": "owner-prompts",
           "description": "Copy-only approved handovers for each research owner"
         },
-        {
-          "title": "Academic workspace",
-          "route": "workspace",
-          "description": "Researcher working areas and tools"
-        }
-      ]
-    },
-    {
-      "group": "Academic writing and controls",
-      "items": [
         {
           "title": "Thesis writing and production guide",
           "route": "academic-writing/thesis-build-guide",
@@ -52,41 +62,6 @@
           "description": "Discussion, LaTeX, presentation and research website controls"
         },
         {
-          "title": "Research search library",
-          "route": "search",
-          "description": "Research-only public-safe resource and history search"
-        }
-      ]
-    },
-    {
-      "group": "Guidance and quality",
-      "items": [
-        {
-          "title": "Start here",
-          "route": "start-here",
-          "description": "Guided research operating instructions"
-        },
-        {
-          "title": "Open research debts",
-          "route": "debts",
-          "description": "Scientific and documentation holds, not automatic completion"
-        },
-        {
-          "title": "Research roadmap",
-          "route": "roadmap",
-          "description": "Research implementation roadmap and outstanding QA"
-        },
-        {
-          "title": "Git branches and history",
-          "route": "branches",
-          "description": "Version history and observed branch inventory"
-        },
-        {
-          "title": "Technology",
-          "route": "technology",
-          "description": "Research tools and implementation technology"
-        },
-        {
           "title": "How to",
           "route": "how-to",
           "description": "Research workflow and operating guidance"
@@ -94,8 +69,43 @@
       ]
     },
     {
-      "group": "Research demos and modules",
+      "group": "Version history, releases and outstanding work",
       "items": [
+        {
+          "title": "Git branches and history",
+          "route": "branches",
+          "description": "Version history and observed branch inventory"
+        },
+        {
+          "title": "Research roadmap",
+          "route": "roadmap",
+          "description": "Research implementation roadmap and outstanding QA"
+        },
+        {
+          "title": "Open research debts",
+          "route": "debts",
+          "description": "Scientific and documentation holds, not automatic completion"
+        },
+        {
+          "title": "Technology",
+          "route": "technology",
+          "description": "Research tools and implementation technology"
+        }
+      ]
+    },
+    {
+      "group": "Research programmes and public demonstrations",
+      "items": [
+        {
+          "title": "AEC and BIM–GIS research",
+          "route": "researchers/fabin-gurung/websites/aec",
+          "description": "Public research programme and methodology resources"
+        },
+        {
+          "title": "Hydropower and PhD research",
+          "route": "researchers/fabin-gurung/websites/hydropower-phd",
+          "description": "Public-safe research programme and proposal resources"
+        },
         {
           "title": "Methodology demo",
           "route": "methodology-demo",
@@ -116,7 +126,51 @@
           "title": "Hydropower Nepal map",
           "route": "hydropower-nepal-map",
           "description": "Historical hydropower geography demo"
+        },
+        {
+          "title": "Hydropower data schema",
+          "route": "hydropower-data-schema",
+          "description": "Historical data schema demonstration"
+        },
+        {
+          "title": "Hydropower data tables",
+          "route": "hydropower-data-tables",
+          "description": "Historical data table demonstration"
         }
+      ]
+    }
+  ],
+  "project_groups": [
+    {
+      "group": "Structural engineering and BIM–GIS",
+      "researchers": [
+        "fabin-gurung",
+        "saugat-paneru",
+        "nabin-bista",
+        "rupesh-man-pradhan",
+        "krishna-kumar-gupta",
+        "sunil-rana",
+        "sandip-gurung"
+      ]
+    },
+    {
+      "group": "Water, hydropower and environmental engineering",
+      "researchers": [
+        "shisheer-kc",
+        "anil-neupane",
+        "binay-karki"
+      ]
+    },
+    {
+      "group": "Construction management",
+      "researchers": [
+        "safal-dawadi"
+      ]
+    },
+    {
+      "group": "Registered; discipline not verified",
+      "researchers": [
+        "safal-thapa"
       ]
     }
   ]
