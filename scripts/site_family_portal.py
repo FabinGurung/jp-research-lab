@@ -51,15 +51,33 @@ def build_academic_portal(out):
         )
         groups.append('<section class="section"><h2>' + esc(group["group"]) + '</h2>'
                       '<div class="grid">' + cards + '</div></section>')
+    # Public-only navigation: registry slugs and display names already published on researcher pages.
+    people = {r["slug"]: r["display_name"] for r in load(Path("registry/researchers.json"))["researchers"]}
+    project_groups = []
+    seen = set()
+    for group in nav["project_groups"]:
+        links = []
+        for slug in group["researchers"]:
+            if slug not in people or slug in seen:
+                raise ValueError("Invalid or duplicate researcher in file cabinet: " + slug)
+            seen.add(slug)
+            links.append('<li><a href="../researchers/' + esc(slug) + '/index.html">' + esc(people[slug]) + '</a></li>')
+        project_groups.append('<article class="card"><h3>' + esc(group["group"]) + '</h3><ul>' + "".join(links) + '</ul></article>')
+    if seen != set(people):
+        raise ValueError("File cabinet does not include every registered researcher")
+    cabinet = ('<section class="section" aria-labelledby="file-cabinet"><h2 id="file-cabinet">Research file cabinet</h2>'
+               '<p>Choose a researcher by discipline. Each workspace separates discussion, LaTeX, presentations, evidence and version history. '
+               'Private Drive files remain accessible only through their existing permissions; the portal is not the storage authority.</p>'
+               '<div class="grid">' + "".join(project_groups) + '</div></section>')
     body = (
         '<main class="wrap hero"><div class="eyebrow">Academic Writing · Family Hub</div>'
         '<h1>Research, theses and academic controls</h1>'
         '<p class="lead">The parent workspace for every research-related page: researcher workspaces, thesis folder roles, '
         'manuscripts, presentations, science QA, academic history and supporting demonstrations.</p>'
         '<div class="notice"><strong>Preserved links:</strong> existing researcher and research URLs still work. '
-        'Only their navigation has been grouped under Academic Writing; no underlying research source was moved.</div>'
+        'Existing researcher URLs and active source locations are preserved; historical and unresolved intake is handled by the authorized Drive cabinet.</div>'
         '<p><a href="control-tower/index.html">Open the separate Academic Family Control Tower →</a></p>'
-        + "".join(groups) + '</main>'
+        + cabinet + "".join(groups) + '</main>'
     )
     body=body.replace("</main>", '<section class="section"><h2>Document authorship and publication</h2><p><a href="../memory-wall/index.html">Read the shared Memory Wall</a></p></section></main>')
     write(out, "academic-writing/index.html", shell("Academic Writing", body, 1))
