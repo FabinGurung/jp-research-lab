@@ -325,7 +325,7 @@
           "content_policy": "TYPESCRIPT_YAML_JSON_HTML_CSS_SVG_SOURCE_ONLY"
         }
       },
-      "public_note": "R3.14 (3 December 2026) — current working thesis for submission preparation, 102 pages, incorporating the 17-point manuscript revision. The modular source (143 files), current data and reproducible grouped analytical results are available in the linked Drive folder. Presentation and Word review derivative are historical. Institutional certification and Git manuscript-source admission are separate.",
+      "public_note": "The linked working-thesis PDF is named R3.15 (12 December 2026) at the existing stable Drive ID. The latest detailed owner checkpoint inspected records R3.14 (3 December 2026); exact R3.15 source/PDF admission is not independently established by this pointer check. Presentation and Word review derivative remain historical. Institutional certification and Git manuscript-source admission are separate.",
       "governance": {
         "read_first": "researchers/anil-neupane/AGENTS.md",
         "engine_protocol": "docs/RESEARCHER_ENGINE_READ_FIRST.md",
